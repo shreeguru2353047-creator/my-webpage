@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #0b0b12;
+    color: #ffffff;
+}
+
+nav {
+    background: #121220;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffcc00;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+.banner {
+    height: 80vh;
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ),
+    url("https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1400&q=60");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner h1 {
+    font-size: 3.5rem;
+    color: #ffcc00;
+}
+
+.section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.card {
+    background: #1a1a2e;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+button, input[type="submit"] {
+    background: #ffcc00;
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: #e6b800;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 20px;
+    border-radius: 6px;
+    border: none;
+}
+
+footer {
+    background: #121220;
+    text-align: center;
+    padding: 15px;
+}
